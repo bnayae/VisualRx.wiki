@@ -1,4 +1,4 @@
-Visual Rx# 
+#Visual Rx
 
 **Visual Rx** is a bundle of API and a Viewer which can **monitor** and **visualize Rx datum stream** (at run-time).
 
